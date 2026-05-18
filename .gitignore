@@ -1,0 +1,26 @@
+# ESP-IDF build output
+build/
+sdkconfig
+sdkconfig.old
+
+# GTest build
+test/build/
+
+# Old C test binaries
+test/test_app
+test/test_indicator
+test/test_rtos
+
+# Python
+*.pyc
+__pycache__/
+.venv/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
